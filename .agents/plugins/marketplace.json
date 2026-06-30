@@ -1,0 +1,20 @@
+{
+  "name": "secure-coding-guard",
+  "interface": {
+    "displayName": "Secure Coding Guard"
+  },
+  "plugins": [
+    {
+      "name": "secure-coding-guard",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

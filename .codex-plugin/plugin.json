@@ -1,0 +1,38 @@
+{
+  "name": "secure-coding-guard",
+  "version": "0.1.0",
+  "description": "Bilingual secure coding workflow and deterministic tripwires for AI-assisted development.",
+  "author": {
+    "name": "Secure Coding Guard contributors",
+    "url": "https://github.com/cocofabio/secure-coding-guard"
+  },
+  "repository": "https://github.com/cocofabio/secure-coding-guard",
+  "homepage": "https://github.com/cocofabio/secure-coding-guard",
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "secure-coding",
+    "ai-coding",
+    "vibe-coding",
+    "codex",
+    "claude-code"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Secure Coding Guard",
+    "shortDescription": "Security tripwires for AI-generated code.",
+    "longDescription": "Secure Coding Guard routes high-risk coding tasks through bilingual security defaults, deterministic gates, dependency checks, and evidence-backed risk acceptance. It is designed to stay quiet for low-risk work and become strict at authentication, authorization, uploads, payments, PII, admin APIs, SSRF, secrets, crypto, and dependency boundaries.",
+    "developerName": "Secure Coding Guard contributors",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Security",
+      "Code Review",
+      "Hooks"
+    ],
+    "defaultPrompt": [
+      "Review this auth or permission change with Secure Coding Guard.",
+      "Create a security contract for this high-risk feature.",
+      "Check new dependencies before installing them."
+    ]
+  }
+}

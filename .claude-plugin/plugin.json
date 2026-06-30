@@ -1,0 +1,21 @@
+{
+  "name": "secure-coding-guard",
+  "displayName": "Secure Coding Guard",
+  "description": "Bilingual secure coding workflow and deterministic tripwires for AI-assisted development.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Secure Coding Guard contributors"
+  },
+  "repository": "https://github.com/cocofabio/secure-coding-guard",
+  "license": "MIT",
+  "skills": "./skills/",
+  "hooks": "./hooks/hooks.json",
+  "keywords": [
+    "security",
+    "secure-coding",
+    "ai-coding",
+    "vibe-coding",
+    "claude-code",
+    "codex"
+  ]
+}

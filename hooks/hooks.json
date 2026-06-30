@@ -1,0 +1,38 @@
+{
+  "description": "Secure Coding Guard deterministic hooks for Claude Code.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "SCG_HOOK_HOST=claude python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/pre-write-scan.py\"",
+            "timeout": 30
+          }
+        ]
+      },
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "SCG_HOOK_HOST=claude python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/pre-install-depcheck.py\"",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "SCG_HOOK_HOST=claude python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/stop-contract-gate.py\"",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}

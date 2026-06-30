@@ -1,0 +1,19 @@
+name: secure-coding-guard-l1b-dangerous-primitives
+version: 0.1.0
+description: Former L2a primitives that are enforced as deterministic gates.
+primitives:
+  password_hashing:
+    bad: ["md5", "sha1", "sha256 direct password hash"]
+    good: ["argon2id", "bcrypt"]
+  jwt:
+    bad: ["alg:none", "disabled signature verification", "decode-only auth"]
+    good: ["verify signature", "pin algorithms", "validate exp/aud/iss"]
+  csrf:
+    bad: ["csrf_exempt on cookie-authenticated mutations"]
+    good: ["framework CSRF middleware", "SameSite cookies"]
+  html:
+    bad: ["dangerouslySetInnerHTML", "innerHTML", "v-html without sanitizer"]
+    good: ["framework escaping", "DOMPurify for explicit rich text"]
+  serialization:
+    bad: ["pickle.loads on untrusted data", "yaml.load"]
+    good: ["schema-validated JSON", "yaml.safe_load"]

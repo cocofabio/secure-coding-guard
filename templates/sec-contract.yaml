@@ -1,0 +1,33 @@
+feature: ""
+owner: ""
+created_at: ""
+language: ""
+risk_level: "medium"
+trust_boundaries:
+  - source: ""
+    trusted: false
+data_classification:
+  credentials: false
+  pii: false
+  payment: false
+  admin: false
+authn_authz:
+  authentication_required: false
+  object_level_authorization: ""
+  function_level_authorization: ""
+threats:
+  - threat: ""
+    control: ""
+secure_defaults:
+  provider_backed_payments: false
+  scoped_queries: false
+  parameterized_queries: false
+  csrf_enabled: false
+  secrets_out_of_source: false
+  pii_minimized: false
+residual_risk:
+  - ""
+release_gate:
+  human_security_review_required: false
+  reviewer: ""
+  reviewed_at: ""

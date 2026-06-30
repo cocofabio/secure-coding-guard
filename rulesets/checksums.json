@@ -1,0 +1,5 @@
+{
+  "version": "0.1.0",
+  "note": "Checksums are populated by release automation. Core rule files are intended to be plugin-owned and additive-only in projects.",
+  "files": {}
+}

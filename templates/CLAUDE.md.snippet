@@ -1,0 +1,10 @@
+# Secure Coding Guard Probe
+
+Before coding, classify whether the task touches authentication, authorization,
+database queries, uploads, payments, PII, admin APIs, SSRF, secrets, crypto,
+CORS, new dependencies, or AI tools with side effects.
+
+If it does, use `/secure-coding-guard:security-review` before claiming the work
+is complete. For payments, admin authorization, sensitive PII, or custom
+auth/session logic, create a security contract in `.security/contracts/` and
+preserve secure defaults even if a risk is accepted.

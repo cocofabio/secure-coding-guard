@@ -1,0 +1,27 @@
+{
+  "name": "secure-coding-guard",
+  "owner": {
+    "name": "Secure Coding Guard contributors"
+  },
+  "description": "Security tripwires for AI-generated code.",
+  "plugins": [
+    {
+      "name": "secure-coding-guard",
+      "displayName": "Secure Coding Guard",
+      "source": ".",
+      "description": "Bilingual secure coding workflow and deterministic tripwires for AI-assisted development.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Secure Coding Guard contributors"
+      },
+      "repository": "https://github.com/cocofabio/secure-coding-guard",
+      "license": "MIT",
+      "category": "Developer Tools",
+      "tags": [
+        "security",
+        "ai-coding",
+        "secure-coding"
+      ]
+    }
+  ]
+}
